@@ -1,3 +1,2 @@
 Mon premier depot Git
-Je m'appelle Mohamed 
-mo is my namee 
+Je m'appelle Mohamed
